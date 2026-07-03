@@ -1,0 +1,6 @@
+# Generated TPC-H data files (regenerate with dbgen)
+*.tbl
+
+# OS/editor junk
+.DS_Store
+*.swp
